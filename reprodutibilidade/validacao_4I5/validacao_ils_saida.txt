@@ -1,0 +1,1 @@
+instance=4I5 algorithm=ILS profit=957 weight=837 capacity=1800 start_time="2026-11-29 15:52:35.629" end_time="2026-11-29 15:52:45.629" time_ms=10000 valid=true

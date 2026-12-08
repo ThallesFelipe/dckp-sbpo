@@ -1,0 +1,2 @@
+instance=4I5 algorithm=Greedy_MaxProfit profit=859 weight=759 capacity=1800 start_time="2026-11-29 15:52:21.332" end_time="2026-11-29 15:52:21.332" time_ms=0 valid=true
+instance=4I5 algorithm=VND profit=957 weight=837 capacity=1800 start_time="2026-11-29 15:52:28.949" end_time="2026-11-29 15:52:28.950" time_ms=0 valid=true

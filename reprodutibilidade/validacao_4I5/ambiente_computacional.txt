@@ -1,0 +1,30 @@
+AMBIENTE COMPUTACIONAL — TESTES COMPLEMENTARES DA INSTÂNCIA 4I5
+Data dos testes: 29/11/2026. Registro consolidado: 07/12/2026.
+
+Informações comprovadas pelas saídas preservadas:
+- C++: configuração CMake Release, gerador Ninja; DCKP_ENABLE_SANITIZERS=OFF;
+  DCKP_ENABLE_HARDENING=ON. O comando make build informou "no work to do";
+  portanto, não houve recompilação naquele comando.
+- Gulosa, VND e ILS: limite de 10000 ms, semente 162; ILS com --verbose.
+- JavaScript: emulação de std::sort/libstdc++, checksum da ordem 26899431;
+  495 combinações de remoção; 2500 construções diversificadas, semente 162.
+- Python: versão 3.12.16 indicada no prompt do terminal durante o teste CP-SAT.
+- OR-Tools 9.15.6755, CP-SAT com 1 worker, semente 162 e limite de 60 s.
+- Instância: DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5.
+- Branch indicada no prompt: master, com alterações locais.
+
+Informações históricas ainda não confirmadas:
+- Processador, memória, arquitetura, distribuição Linux e kernel.
+- Versões do Node.js, compilador C++ e biblioteca libstdc++.
+- Commit, diferenças locais, flags efetivas de compilação e hash do binário.
+
+O ambiente das 500 execuções originais, registrado na Seção 4.1, não deve ser
+atribuído aos testes complementares sem confirmação do autor.
+O script registrar_ambiente.sh registra o estado ATUAL da máquina e do repositório,
+sem recompilar ou executar os algoritmos. O resultado não é prova retrospectiva
+do ambiente de 29/11/2026. Conservar os registros separadamente e confirmar quais
+informações permaneceram inalteradas desde a execução original.
+
+Referência oficial do solver: Perron, Laurent; Didier, Frédéric. CP-SAT, versão
+9.15.6755. Google, 2026. https://developers.google.com/optimization/cp/cp_solver/
+Orientação de citação: https://developers.google.com/optimization/support/cite

@@ -1,0 +1,99 @@
+{
+  "instance": "DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5",
+  "header": {
+    "n": 500,
+    "m": 49561,
+    "C": 1800,
+    "density": 0.3972825651302605,
+    "pMinusWAll": true
+  },
+  "orderChecksum": 26899431,
+  "greedy": {
+    "items": [
+      98,
+      140,
+      247,
+      324,
+      463,
+      486,
+      492,
+      498,
+      499,
+      500
+    ],
+    "count": 10,
+    "profit": 859,
+    "weight": 759,
+    "conflicts": 0
+  },
+  "vnd": {
+    "items": [
+      65,
+      170,
+      185,
+      247,
+      250,
+      261,
+      463,
+      486,
+      492,
+      498,
+      499,
+      500
+    ],
+    "count": 12,
+    "profit": 957,
+    "weight": 837,
+    "conflicts": 0
+  },
+  "conflictHistogram": [
+    0,
+    4,
+    32,
+    63,
+    116,
+    101,
+    96,
+    49,
+    18,
+    9,
+    0,
+    0,
+    0
+  ],
+  "perturbation": {
+    "n": 495,
+    "unchangedRepair": 414,
+    "unchangedVND": 495,
+    "strictGain": 0,
+    "equalDifferent": 0,
+    "lower": 0,
+    "maxProfit": 957
+  },
+  "multistart": {
+    "runs": 2500,
+    "seed": 162,
+    "bestAt": 1029,
+    "items": [
+      235,
+      291,
+      328,
+      341,
+      342,
+      362,
+      388,
+      400,
+      417,
+      449,
+      452,
+      455,
+      465,
+      480,
+      490
+    ],
+    "count": 15,
+    "profit": 1354,
+    "weight": 1204,
+    "conflicts": 0
+  }
+}

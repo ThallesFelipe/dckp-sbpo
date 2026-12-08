@@ -1,0 +1,51 @@
+VALIDAÇÃO EXPLORATÓRIA — INSTÂNCIA 4I5
+Data dos testes: 29/11/2026.
+
+Os scripts JavaScript e Python são os utilizados na investigação da Seção 4.3.1.
+Os logs validacao_ils_log.txt e validacao_ils_saida.txt são cópias integrais dos
+arquivos enviados pelo autor. Os arquivos resultado_javascript.json,
+resultado_cpsat.json e validacao_gulosa_vnd.txt são transcrições dos resultados
+informados pelo autor na conversa, não novas execuções nem logs brutos adicionais.
+O JSON do CP-SAT reúne em uma lista os quatro objetos da saída do terminal.
+
+REPRODUÇÃO (a partir da raiz do repositório dckp-sbpo, com esta pasta nela):
+
+    node reprodutibilidade/validacao_4I5/validacao_4I5.js DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5
+
+    python3.12 -m venv .venv-cpsat
+    source .venv-cpsat/bin/activate
+    python -m pip install -r reprodutibilidade/validacao_4I5/requirements.txt
+    python reprodutibilidade/validacao_4I5/validacao_4I5_cpsat.py DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5 --seconds 60 --workers 1
+
+    make build
+    ./build/dckp_sbpo DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5 --algo Greedy_MaxProfit --time-limit 10000 --seed 162
+    ./build/dckp_sbpo DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5 --algo VND --time-limit 10000 --seed 162
+    ./build/dckp_sbpo DCKP-instances/DCKP-instances-set-I-100/I1-I10/4I5 --algo ILS --time-limit 10000 --seed 162 --verbose > nova_saida_ils.txt 2> novo_log_ils.txt
+
+A instância está no repositório https://github.com/ThallesFelipe/dckp-sbpo
+(não duplicada neste pacote). Os resultados dependentes de tempo podem variar.
+O JavaScript emula a ordenação de empates de std::sort/libstdc++ e não prova
+identidade dos conjuntos selecionados pelo C++.
+O CP-SAT retornou FEASIBLE (773), limite superior 2324, sem prova de otimalidade.
+A solução de lucro 1354 foi verificada separadamente; não foi obtida pelo CP-SAT.
+Estes testes são exploratórios e não substituem as 500 execuções originais.
+
+AMBIENTE REGISTRADO / A COMPLETAR
+Python 3.12.16, OR-Tools 9.15.6755, semente 162, 1 worker CP-SAT.
+Compilação C++ Release, Ninja; comando make build informou 'no work to do'.
+O terminal indicava alterações locais em master. Não foi confirmado o hash do
+executável ou do commit utilizado, nem a versão do Node.js, do compilador ou o
+hardware dos testes complementares. Registrar os dados efetivamente utilizados
+(se disponíveis); não inferir retrospectivamente o ambiente a partir de outro.
+Comandos úteis: git rev-parse HEAD; git status --short; git diff --stat;
+g++ --version; node --version; python --version; lscpu; cat /etc/os-release.
+
+ATUALIZAÇÃO DE 07/12/2026
+O arquivo ambiente_computacional.txt consolida o que se conhece dos testes.
+Para registrar o ambiente atual, execute na raiz de dckp-sbpo, com o ambiente
+Python usado para CP-SAT ativado:
+    bash reprodutibilidade/validacao_4I5/registrar_ambiente.sh
+Confira os dados antes de publicar (inclusive nomes de arquivos locais e caminhos
+ou URLs de dependências). O registro não sobrescreve os resultados históricos.
+Se existirem alterações locais relevantes, preserve uma cópia do código fonte
+utilizado ou um patch revisado, além do hash do commit.

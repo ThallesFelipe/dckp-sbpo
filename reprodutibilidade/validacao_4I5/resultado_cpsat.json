@@ -1,0 +1,81 @@
+[
+  {
+    "n": 500,
+    "m": 49561,
+    "capacity": 1800,
+    "density": 0.3972825651302605
+  },
+  {
+    "label": "reproducao_957",
+    "items": [
+      65,
+      170,
+      185,
+      247,
+      250,
+      261,
+      463,
+      486,
+      492,
+      498,
+      499,
+      500
+    ],
+    "profit": 957,
+    "weight": 837,
+    "conflicts": 0,
+    "feasible": true
+  },
+  {
+    "label": "certificado_1354",
+    "items": [
+      235,
+      291,
+      328,
+      341,
+      342,
+      362,
+      388,
+      400,
+      417,
+      449,
+      452,
+      455,
+      465,
+      480,
+      490
+    ],
+    "profit": 1354,
+    "weight": 1204,
+    "conflicts": 0,
+    "feasible": true
+  },
+  {
+    "ortools_version": "9.15.6755",
+    "status": "FEASIBLE",
+    "seconds_limit": 60.0,
+    "workers": 1,
+    "seed": 162,
+    "wall_time": 60.000297416,
+    "upper_bound": 2324.0,
+    "items": [
+      66,
+      68,
+      97,
+      98,
+      108,
+      163,
+      195,
+      226,
+      236,
+      390,
+      451,
+      493,
+      499
+    ],
+    "profit": 773,
+    "weight": 643,
+    "conflicts": 0,
+    "feasible": true
+  }
+]
